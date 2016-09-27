@@ -1,1 +1,1 @@
-https://github.com/jtlivio/jl-spfx-project-webparts/wiki/
+My BLOG - https://sptime.wordpress.com
