@@ -1,1 +1,1 @@
-https://github.com/jtlivio/jl-spfx-project-webparts/wiki/_new?wiki%5Bname%5D=_Footer#
+https://github.com/jtlivio/jl-spfx-project-webparts/wiki/
